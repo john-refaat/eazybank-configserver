@@ -13,7 +13,7 @@ spring:
           # search-locations: "classpath:/config"
           search-locations: "file:///home//john//Documents//EazyBank//config"
         git:
-          uri: "https://github.com/eazybytes/eazybytes-config.git"
+          uri: "https://github.com/john-refaat/eazybank-config.git"
           default-label: main
           timeout: 5
           clone-on-start: true
