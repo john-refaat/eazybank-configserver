@@ -80,7 +80,7 @@
 				<version>3.5.2</version>
 				<configuration>
 					<to>
-						<image>johnrstefanos/eazybank-${project.artifactId}:s6</image>
+						<image>johnrstefanos/eazybank-${project.artifactId}:s7</image>
 					</to>
 				</configuration>
 			</plugin>
